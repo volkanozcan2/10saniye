@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import { TimerDisplay } from './components/TimerDisplay';
 import { Instructions } from './components/Instructions';
 import { isExactTarget } from './utils/time';
