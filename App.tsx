@@ -11,7 +11,7 @@ export default function App() {
   const [status, setStatus] = useState<GameStatus>('idle');
   const [time, setTime] = useState(0);
   
-  const requestRef = useRef<number>();
+  const requestRef = useRef<number>(0);
   const startTimeRef = useRef<number>(0);
   const finalTimeRef = useRef<number>(0);
 
